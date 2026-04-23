@@ -30,6 +30,8 @@ http://localhost:8080/weather/Mumbai
 }
 ```
 💡 Learnings
+```
 API integration using WebClient
 Handling external APIs
 Dynamic backend design
+```
